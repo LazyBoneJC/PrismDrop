@@ -1,11 +1,12 @@
 "use client";
 
+import Image from "next/image";
+import Link from "next/link";
 import { ConnectButton } from "@rainbow-me/rainbowkit";
 import { FaGithub } from "react-icons/fa";
-// import Image from "next/image"; // 如果未來需要使用 Next.js Image
 
 export function Header() {
-  const githubUrl = "https://github.com/lazybonejc"; // 請替換成您的實際連結
+  const githubUrl = "https://github.com/LazyBoneJC/PrismDrop"; // 請替換成您的實際連結
 
   return (
     // <header> 容器設定:
@@ -22,8 +23,10 @@ export function Header() {
       <div className="flex items-center space-x-6">
         {/* 標題 */}
         {/* text-xl: 字體大小 (text-xl = 1.25rem) */}
-        {/* font-bold: 粗體 */}
-        <h1 className="text-xl font-bold text-gray-900">PrismDrop</h1>
+        <Link href="/" className="flex items-center gap-1 text-zinc-800">
+          <Image src="/prism.png" alt="PrismDrop Logo" width={36} height={36} />
+          <h1 className="text-xl font-bold text-gray-900">PrismDrop</h1>
+        </Link>
 
         {/* GitHub 連結/按鈕 */}
         <a
