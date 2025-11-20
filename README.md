@@ -1,4 +1,21 @@
-# 💎 PrismDrop
+<a id="readme-top"></a>
+
+<br />
+<div align="center"\>
+  <a href="https://github.com/LazyBoneJC/PrismDrop">
+    <img src="./public/prism-drop-demo.png" alt="Logo" width="800" height="400">
+  </a>
+
+<h3 align="center"\>💎 PrismDrop 💎</h3>
+   <p align="center"\>
+      An efficient ERC-20 token distribution protocol built with Next.js
+   </p>
+   <p align="center"\>
+     <a href="https://prism-drop.vercel.app/">Ckick here to use PrismDrop</a>
+   </p>
+</div>
+
+---
 
 **PrismDrop** is a decentralized, efficient ERC-20 token distribution protocol built with **Next.js 16**. It allows users to batch-send tokens to multiple recipients in a single transaction, significantly reducing gas costs and simplifying asset management.
 
